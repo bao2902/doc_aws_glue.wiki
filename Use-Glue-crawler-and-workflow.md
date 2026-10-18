@@ -1,6 +1,6 @@
 # Architecture
 
-<img alt="image" src="https://github.com/user-attachments/assets/da684057-4c6c-4999-b819-3397576ce1f8" />
+<img alt="image" src="https://github.com/user-attachments/assets/453133c6-dfc3-45d7-bc40-182099624a45" />
 
 # Concepts
 
@@ -46,8 +46,6 @@ Glue > Data Catalog > Databases > Add database
 
 Data\DIMDELIVERY_DBT_FIVETRAN_DATASET_09-28-26_full.parquet
 
-<img alt="image" src="https://github.com/user-attachments/assets/dc92b0c5-f1c1-4e3d-ab2c-e642443b0485" />
-
 ## Create crawler
 
 Glue > Data Catalog > Crawlers > Create crawler
@@ -62,8 +60,6 @@ Glue > Data Catalog > Crawlers > Create crawler
 * When the crawler detects schema changes in the data store, how should AWS Glue handle table updates in the data catalog? Update the table definition in the data catalog
 
 ## Run crawler and check Athena
-
-<img alt="image" src="https://github.com/user-attachments/assets/26bfebc8-f470-4107-b4a0-d36a0cd1e831" />
 
 # Create Python Shell ETL job
 
@@ -102,5 +98,4 @@ Job details
 * Name: test_workflow_dummy_job
 * Triggered by: On_Crawler_Success
 
-<img alt="image" src="https://github.com/user-attachments/assets/5e55a31f-ce07-40d6-8fee-b2e63ed025c1" />
 
