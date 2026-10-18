@@ -8,8 +8,6 @@
 
 VPC (Virtual Private Cloud) is a logically isolated virtual network inside the AWS cloud dedicated to your AWS account. It mimics a traditional physical network operating in a data center, but gives you complete control over your cloud networking environment.
 
-<img alt="image" src="https://github.com/user-attachments/assets/d7fb7505-5f70-4cd1-979f-c3b457244567" />
-
 ## Public Subnet
 
 Public Subnet is a designated segment of an AWS Virtual Private Cloud (VPC) where resources are directly accessible from and can directly communicate with the public internet.
