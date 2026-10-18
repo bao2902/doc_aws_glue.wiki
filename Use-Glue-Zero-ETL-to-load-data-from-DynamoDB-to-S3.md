@@ -1,6 +1,6 @@
 # Architecture
 
-<img alt="image" src="https://github.com/user-attachments/assets/7fc3b5df-ee0d-4263-bac6-032852c6724e" />
+<img alt="image" src="https://github.com/user-attachments/assets/edf8ee52-7049-457d-820d-ebb5f778874d" />
 
 # Concepts
 
@@ -67,8 +67,6 @@ DynamoDB > Explore items > test_orders_data > Create item
 >   }
 > }
 
-<img alt="image" src="https://github.com/user-attachments/assets/6051d4fb-6c3e-47bb-b2eb-4e0bb3e40f92" />
-
 ## Configure Glue Data Catalog target
 
 Glue > Zero-ETL integrations > Configure target
@@ -114,4 +112,3 @@ Integration details
 
 ## Check Athena
 
-<img alt="image" src="https://github.com/user-attachments/assets/c4dce899-13f2-48de-a8dc-db2169bda91e" />
